@@ -1,25 +1,27 @@
 # Spring Boot Unit Test
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Java](https://img.shields.io/badge/Java-8-orange.svg)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.3.0-brightgreen.svg)](https://spring.io/projects/spring-boot)
-[![Gradle](https://img.shields.io/badge/Gradle-6.3-02303A.svg)](https://gradle.org/)
+[![Java](https://img.shields.io/badge/Java-17-orange.svg)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.13-brightgreen.svg)](https://spring.io/projects/spring-boot)
+[![Gradle](https://img.shields.io/badge/Gradle-8.11.1-02303A.svg)](https://gradle.org/)
 
-A minimal Spring Boot example project demonstrating how to test REST API controllers in Java using `MockMvc`, `@SpringBootTest`, `@AutoConfigureMockMvc`, JUnit, and Gradle.
+A minimal Spring Boot example project demonstrating how to test REST API controllers in Java using `MockMvc`, `@SpringBootTest`, `@AutoConfigureMockMvc`, JUnit 5, and Gradle.
+
+> **Note:** The original legacy version (Java 8 / Spring Boot 2.3.0 / Gradle 6.3) is archived under release [`v0.1.0-legacy`](https://github.com/sinhsac/spring-boot-unit-test/releases/tag/v0.1.0-legacy).
 
 ## Key Features
 
 - **Component-oriented REST API**: Separate controllers (`GetAll` and `GetOne`) under `/api/v1/articles` returning `Article` domain models with UUID identifiers.
 - **MockMvc controller testing**: Verifies HTTP status codes and JSON payloads using `MockMvcRequestBuilders` and `MockMvcResultMatchers` (`status()` and `jsonPath()`).
 - **Application context verification**: Includes a baseline `@SpringBootTest` check (`ApplicationTests`) confirming the Spring application context loads cleanly.
-- **Gradle Wrapper support**: Self-contained Gradle 6.3 wrapper configured with `useJUnitPlatform()` for consistent test execution across environments.
+- **Gradle Wrapper support**: Self-contained Gradle 8.11.1 wrapper configured with `useJUnitPlatform()` for consistent test execution across environments.
 
 ## Tech Stack
 
-- **Language**: Java 8 (`sourceCompatibility = 1.8`)
-- **Framework**: Spring Boot `2.3.0.RELEASE` (`spring-boot-starter-web`)
-- **Testing**: `spring-boot-starter-test`, JUnit (JUnit Platform / `SpringRunner`), Spring `MockMvc`, JsonPath
-- **Build Tool**: Gradle 6.3 (with Gradle Wrapper)
+- **Language**: Java 17 (Gradle Java toolchain)
+- **Framework**: Spring Boot `3.4.13` (`spring-boot-starter-web`)
+- **Testing**: `spring-boot-starter-test`, JUnit 5 (JUnit Jupiter / JUnit Platform), Spring `MockMvc`, JsonPath
+- **Build Tool**: Gradle 8.11.1 (with Gradle Wrapper)
 
 ## Project Structure
 
@@ -59,7 +61,7 @@ spring-boot-unit-test/
 
 ### Prerequisites
 
-- **JDK 8** (or a JDK version compatible with Gradle 6.3)
+- **JDK 17+** (or a JDK version compatible with Gradle 8.11.1)
 
 ### Clone the Repository
 
